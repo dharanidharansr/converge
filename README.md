@@ -49,19 +49,20 @@ converge/
 ## Installation
 
 ```bash
-npm install unified-sdk
+npm install @dharanidharansr/converge
 ````
 
 ### Example Usage
 
 ```javascript
-import { UnifiedFeedback } from "unified-sdk";
+import { ConvergeFeedback } from "@dharanidharansr/converge";
+import "@dharanidharansr/converge/dist/converge.css";
 
 function App() {
   return (
     <div>
       <h1>My Application</h1>
-      <UnifiedFeedback
+      <ConvergeFeedback
         projectId="your-project-id"
         firebaseUid="user-firebase-uid"
         theme="light"
