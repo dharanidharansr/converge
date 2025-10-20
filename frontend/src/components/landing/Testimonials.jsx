@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    content:
-      "Unified has completely transformed how we collect and analyze user feedback. The AI summaries are a game-changer!",
+    feedback: 
+      "Converge has completely transformed how we collect and analyze user feedback. The AI summaries are a game-changer!",
     name: "Sarah Chen",
     role: "Lead Developer at TechCorp",
     initial: "S",

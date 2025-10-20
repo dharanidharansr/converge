@@ -102,7 +102,7 @@ RAZORPAY_KEY_SECRET=your-razorpay-key-secret
 
 ## Dashboard Setup
 
-1. Visit [unified-chi.vercel.app/dashboard](https://unified-chi.vercel.app/dashboard)
+1. Visit [converge dashboard](https://converge-dashboard.vercel.app/dashboard)
 2. Sign in with Google
 3. Create a new project
 4. Configure form fields and theme
@@ -134,8 +134,8 @@ RAZORPAY_KEY_SECRET=your-razorpay-key-secret
 
 ```bash
 # Clone repository
-git clone https://github.com/romeirofernandes/unified.git
-cd unified
+git clone https://github.com/dharanidharansr/converge.git
+cd converge
 
 # Install dependencies
 npm install
@@ -149,7 +149,7 @@ npm run dev:frontend  # Port 5173
 npm run dev:backend   # Port 8000
 
 # Build SDK
-cd unified-sdk
+cd converge-sdk
 npm install
 npm run build
 npm publish
@@ -186,7 +186,7 @@ npm publish
 ## Support
 
 * **Issues**: [GitHub Issues](https://github.com/dharanidharansr/converge/issues)
-* **Documentation**: [unified-chi.vercel.app/docs](https://unified-chi.vercel.app/docs)
+* **Documentation**: [Converge Docs](https://converge-dashboard.vercel.app/docs)
 
 ---
 

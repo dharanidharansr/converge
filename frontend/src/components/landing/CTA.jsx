@@ -15,8 +15,8 @@ const CTA = ({ onGetStarted }) => {
           Ready to get started?
         </h2>
         <p className="text-[#a1a1a1] mb-6 sm:mb-8 max-w-xs sm:max-w-xl mx-auto text-sm sm:text-base px-2 sm:px-0">
-          Join thousands of developers who are already collecting better
-          feedback with Unified.
+          Start collecting and analyzing valuable user
+          feedback with Converge.
         </p>
         <motion.button
           onClick={onGetStarted}

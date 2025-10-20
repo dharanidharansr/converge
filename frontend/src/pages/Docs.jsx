@@ -17,7 +17,7 @@ const steps = [
   },
   {
     title: "Install SDK",
-    description: "Add the Unified SDK to your project.",
+    description: "Add the Converge SDK to your project.",
     steps: [
       "Open your terminal",
       "Navigate to your project",
@@ -73,7 +73,7 @@ const Docs = () => {
           <div className="text-center space-y-4 pb-8 border-b border-[#383838]">
             <h1 className="text-4xl font-bold">Documentation</h1>
             <p className="text-[#a1a1a1] text-lg">
-              Follow these simple steps to integrate Unified in your project
+              Follow these simple steps to integrate Converge in your project
             </p>
           </div>
 

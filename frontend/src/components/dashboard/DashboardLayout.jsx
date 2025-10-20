@@ -51,7 +51,7 @@ const DashboardLayout = ({ children }) => {
         {/* Header */}
         <div className="p-4 flex items-center justify-between border-b border-[#383838]">
           {!isCollapsed && (
-            <h1 className="text-2xl font-bold text-[#737373]">Unified</h1>
+            <h1 className="text-2xl font-bold text-[#737373]">Converge</h1>
           )}
           <button
             onClick={() => setIsCollapsed(!isCollapsed)}
@@ -99,7 +99,7 @@ const DashboardLayout = ({ children }) => {
 
       {/* Mobile Header */}
       <div className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-[#191919] border-b border-[#383838] px-4 py-3 flex items-center justify-between">
-        <h1 className="text-xl font-bold text-[#737373]">Unified</h1>
+        <h1 className="text-xl font-bold text-[#737373]">Converge</h1>
         <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           className="p-2 hover:bg-[#262626] rounded-lg transition-colors"
@@ -129,7 +129,7 @@ const DashboardLayout = ({ children }) => {
       >
         {/* Mobile Header */}
         <div className="p-4 border-b border-[#383838]">
-          <h1 className="text-2xl font-bold text-[#737373]">Unified</h1>
+          <h1 className="text-2xl font-bold text-[#737373]">Converge</h1>
         </div>
 
         {/* Mobile Navigation */}

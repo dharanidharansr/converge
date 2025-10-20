@@ -76,7 +76,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
         });
         setIsOpen(false);
         setShowToast(true);
-        localStorage.setItem(`unified-feedback-${projectId}`, "submitted");
+        localStorage.setItem(`converge-feedback-${projectId}`, "submitted");
       } catch (error) {
         console.error("Failed to submit feedback:", error);
       }
@@ -85,7 +85,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
   );
 
   useEffect(() => {
-    const wasSubmitted = localStorage.getItem(`unified-feedback-${projectId}`);
+    const wasSubmitted = localStorage.getItem(`converge-feedback-${projectId}`);
     if (wasSubmitted) {
       setIsVisible(false);
     }
@@ -200,7 +200,7 @@ const FeedbackButton = ({
         setIsDragging(false);
         if (isOverDeleteZone(info.point)) {
           setIsVisible(false);
-          localStorage.setItem(`unified-feedback-${projectId}`, "removed");
+          localStorage.setItem(`converge-feedback-${projectId}`, "removed");
         } else {
           x.set(0);
           y.set(0);
