@@ -17,8 +17,8 @@ const Footer = () => {
           <p>© {new Date().getFullYear()} Converge. All rights reserved.</p>
           <p>
             crafted by{" "}
-            <a href="https://github.com/romeirofernandes" target="_blank">
-              <span className="text-white">romeiro</span>
+            <a href="https://github.com/dharanidharansr" target="_blank">
+              <span className="text-white">dharanidharansr</span>
             </a>
           </p>
         </div>

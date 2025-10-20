@@ -4,24 +4,45 @@ import { motion } from "framer-motion";
 const testimonials = [
   {
     content: 
-      "Converge has completely transformed how we collect and analyze user feedback. The AI summaries are a game-changer!",
-    name: "Sarah Chen",
-    role: "Lead Developer at TechCorp",
-    initial: "S",
+      "Converge has completely transformed how we collect user feedback. The integration was seamless and the AI-powered insights are incredible!",
+    name: "Emily Rodriguez",
+    role: "Senior Developer at CloudTech",
+    initial: "E",
   },
   {
     content:
-      "Implementation was super easy. Just one line of code and we were up and running with a professional feedback system.",
-    name: "Michael Ross",
-    role: "Frontend Engineer at StartupX",
+      "Best feedback tool I've used! Setup took less than 5 minutes and our team loves the customizable forms and real-time analytics.",
+    name: "James Wilson",
+    role: "CTO at InnovateLabs",
+    initial: "J",
+  },
+  {
+    content:
+      "The dark mode support and drag-to-dismiss feature make this SDK stand out. Our users appreciate the clean, modern interface.",
+    name: "Priya Sharma",
+    role: "Product Designer at DesignHub",
+    initial: "P",
+  },
+  {
+    content:
+      "Finally, a feedback solution that doesn't require backend work! The Firebase integration works flawlessly and saves us tons of development time.",
+    name: "Marcus Chen",
+    role: "Lead Engineer at StartupFlow",
     initial: "M",
   },
   {
     content:
-      "The customizable forms and real-time analytics have helped us make better product decisions faster than ever.",
-    name: "Alex Kumar",
-    role: "Product Manager at DevFlow",
-    initial: "A",
+      "The AI summaries have helped us identify user pain points 10x faster. Converge is now an essential part of our product development workflow.",
+    name: "Sofia Martinez",
+    role: "Product Manager at TechVision",
+    initial: "S",
+  },
+  {
+    content:
+      "Love how lightweight and performant it is! No impact on our app's load time, and the feedback quality has improved significantly.",
+    name: "David Kumar",
+    role: "Frontend Architect at WebScale",
+    initial: "D",
   },
 ];
 
