@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    feedback: 
+    content: 
       "Converge has completely transformed how we collect and analyze user feedback. The AI summaries are a game-changer!",
     name: "Sarah Chen",
     role: "Lead Developer at TechCorp",
