@@ -71,7 +71,7 @@ const Navbar = ({ onGetStarted }) => {
             }}
             className="text-2xl font-bold text-[#fafafa]"
           >
-            Unified
+            Converge
           </motion.h1>
 
           <motion.nav
@@ -141,7 +141,7 @@ const Navbar = ({ onGetStarted }) => {
           }}
           className="text-xl font-bold text-[#fafafa]"
         >
-          Unified
+          Converge
         </motion.h1>
 
         <button
