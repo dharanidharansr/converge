@@ -101,7 +101,7 @@ const PrivacyPolicy = () => {
               <h2 className="text-2xl font-semibold mb-4">Contact Us</h2>
               <p className="text-[#a1a1a1] leading-relaxed">
                 If you have any questions about this Privacy Policy, please
-                contact us at support@converge.com
+                contact us at dharanidharan.sr@outlook.com
               </p>
             </section>
           </div>

@@ -108,7 +108,7 @@ const RefundPolicy = () => {
               </h2>
               <p className="text-[#a1a1a1] leading-relaxed">
                 If you have any disputes regarding your donation, please contact
-                us first at support@converge.com. We are committed to resolving
+                us first at dharanidharan.sr@outlook.com. We are committed to resolving
                 any issues fairly and promptly.
               </p>
             </section>
@@ -117,7 +117,7 @@ const RefundPolicy = () => {
               <h2 className="text-2xl font-semibold mb-4">Contact Us</h2>
               <p className="text-[#a1a1a1] leading-relaxed">
                 For any questions regarding this Cancellation and Refund Policy,
-                please contact us at support@converge.com
+                please contact us at dharanidharan.sr@outlook.com
               </p>
             </section>
           </div>
