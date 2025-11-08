@@ -9,6 +9,9 @@ import Dashboard from "./pages/Dashboard";
 import Feedbacks from "./pages/Feedbacks";
 import Settings from "./pages/Settings";
 import Docs from "./pages/Docs";
+import Contact from "./pages/Contact";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import RefundPolicy from "./pages/RefundPolicy";
 
 const App = () => {
   return (
@@ -51,6 +54,9 @@ const App = () => {
             }
           />
           <Route path="/docs" element={<Docs />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/refund-policy" element={<RefundPolicy />} />
         </Routes>
       </AuthProvider>
     </BrowserRouter>
