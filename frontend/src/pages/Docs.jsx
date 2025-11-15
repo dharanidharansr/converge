@@ -40,6 +40,7 @@ function App() {
     <ConvergeFeedback 
       projectId={import.meta.env.VITE_PROJECT_ID}
       firebaseUid={import.meta.env.VITE_FIREBASE_UID}
+      baseUrl="https://converge-pfv0.onrender.com"
       theme="light"
     />
   );

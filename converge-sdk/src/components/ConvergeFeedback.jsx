@@ -5,9 +5,10 @@ import FeedbackModal from "./FeedbackModal";
 import Toast from "./Toast";
 import DeleteZone from "./DeleteZone";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API_URL = import.meta.env.VITE_API_URL || "https://converge-pfv0.onrender.com";
 
-const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
+const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid, apiUrl }) => {
+  const baseUrl = apiUrl || API_URL;
   const [isOpen, setIsOpen] = useState(false);
   const [formData, setFormData] = useState(null);
   const [error, setError] = useState(null);
@@ -26,7 +27,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
         setLoading(true);
         setError(null);
 
-        const response = await fetch(`${API_URL}/api/projects/${projectId}`, {
+        const response = await fetch(`${baseUrl}/api/projects/${projectId}`, {
           headers: {
             "Content-Type": "application/json",
             "firebase-uid": firebaseUid,
@@ -50,7 +51,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
     if (projectId && firebaseUid) {
       fetchProject();
     }
-  }, [projectId, firebaseUid]);
+  }, [projectId, firebaseUid, baseUrl]);
 
   const handleInputChange = useCallback((fieldId, value) => {
     setAnswers((prev) => ({
@@ -63,7 +64,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
     async (e) => {
       e.preventDefault();
       try {
-        await fetch(`${API_URL}/api/feedback`, {
+        await fetch(`${baseUrl}/api/feedback`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -81,7 +82,7 @@ const ConvergeFeedback = memo(({ projectId, theme = "light", firebaseUid }) => {
         console.error("Failed to submit feedback:", error);
       }
     },
-    [answers, projectId, firebaseUid]
+    [answers, projectId, firebaseUid, baseUrl]
   );
 
   useEffect(() => {

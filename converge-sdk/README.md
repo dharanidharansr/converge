@@ -29,6 +29,7 @@ function App() {
     <ConvergeFeedback
       projectId="your-project-id"
       firebaseUid="your-firebase-uid"
+      apiUrl="https://converge-pfv0.onrender.com" // Optional: defaults to production
       theme="light" // or "dark"
     />
   );
@@ -37,11 +38,12 @@ function App() {
 
 ## Props
 
-| Prop        | Type              | Required | Description                                         |
-| ----------- | ----------------- | -------- | --------------------------------------------------- |
-| projectId   | string            | Yes      | Your project ID from Converge dashboard             |
-| firebaseUid | string            | Yes      | Firebase user ID for authentication                 |
-| theme       | "light" \| "dark" | No       | Theme for the feedback component (default: "light") |
+| Prop        | Type              | Required | Description                                                    |
+| ----------- | ----------------- | -------- | -------------------------------------------------------------- |
+| projectId   | string            | Yes      | Your project ID from Converge dashboard                        |
+| firebaseUid | string            | Yes      | Firebase user ID for authentication                            |
+| apiUrl      | string            | No       | Backend API URL (default: "https://converge-pfv0.onrender.com")|
+| theme       | "light" \| "dark" | No       | Theme for the feedback component (default: "light")            |
 
 ## Usage
 
@@ -72,6 +74,7 @@ function App() {
       <ConvergeFeedback
         projectId={import.meta.env.CONVERGE_PROJECT_ID}
         firebaseUid={import.meta.env.FIREBASE_UID}
+        apiUrl="https://converge-pfv0.onrender.com"
         theme="dark"
       />
     </div>
