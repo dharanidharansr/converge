@@ -22,6 +22,34 @@ async function startServer() {
   });
 }
 
+async function launchBrowser() {
+  const launchOptions = { args: ['--no-sandbox', '--disable-setuid-sandbox'] };
+
+  if (process.platform === 'linux' || process.env.VERCEL) {
+    try {
+      const chromiumModule = await import('@sparticuz/chromium');
+      const chromium = chromiumModule.default ?? chromiumModule;
+
+      return puppeteer.launch({
+        args: [...chromium.args, '--no-sandbox', '--disable-setuid-sandbox'],
+        defaultViewport: chromium.defaultViewport,
+        executablePath: await chromium.executablePath(),
+        headless: chromium.headless,
+      });
+    } catch (error) {
+      console.warn('Serverless Chromium is unavailable; skipping prerender.', error);
+      return null;
+    }
+  }
+
+  try {
+    return await puppeteer.launch(launchOptions);
+  } catch (error) {
+    console.warn('Puppeteer browser is unavailable; skipping prerender.', error);
+    return null;
+  }
+}
+
 async function prerender() {
   if (!fs.existsSync(DIST_DIR)) {
     console.error('Dist directory not found. Run build first.');
@@ -29,7 +57,13 @@ async function prerender() {
   }
 
   const server = await startServer();
-  const browser = await puppeteer.launch({ args: ['--no-sandbox', '--disable-setuid-sandbox'] });
+  const browser = await launchBrowser();
+
+  if (!browser) {
+    server.close();
+    return;
+  }
+
   const page = await browser.newPage();
 
   for (const route of ROUTES) {
