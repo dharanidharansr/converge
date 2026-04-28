@@ -1,9 +1,15 @@
 import React from "react";
 import { motion } from "framer-motion";
+import Seo from "../components/Seo";
 
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-[#fafafa] py-20 px-4">
+      <Seo
+        title="Converge Privacy Policy"
+        description="Read how Converge collects, uses, and protects user data across the feedback platform and dashboard."
+        path="/privacy-policy"
+      />
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

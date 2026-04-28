@@ -8,7 +8,7 @@ const Hero = ({ onGetStarted }) => {
     <div className="relative mx-auto my-12 flex max-w-7xl flex-col items-center justify-center">
       <div className="px-4 py-10 md:py-20">
         <h1 className="relative z-10 mx-auto max-w-4xl text-center text-2xl font-bold text-[#fafafa] md:text-4xl lg:text-6xl">
-          {"Collect feedback with AI-powered insights"
+          {"Converge helps you collect feedback with AI-powered insights"
             .split(" ")
             .map((word, index) => (
               <motion.span
@@ -33,7 +33,7 @@ const Hero = ({ onGetStarted }) => {
           transition={{ duration: 0.3, delay: 0.8 }}
           className="relative z-10 mx-auto max-w-xl py-4 text-center text-lg font-normal text-[#a1a1a1]"
         >
-          Add a beautiful feedback component to your website with one line of
+          Add a beautiful feedback component to your React app with one line of
           code. Collect, analyze, and act on user feedback - all in one place.
         </motion.p>
 

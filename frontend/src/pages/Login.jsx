@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { FcGoogle } from "react-icons/fc";
+import Seo from "../components/Seo";
 
 const Login = () => {
   const [email, setEmail] = useState("");
@@ -32,6 +33,12 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-[#171717] text-[#e5e5e5] flex items-center justify-center px-4 py-8">
+      <Seo
+        title="Converge Login"
+        description="Sign in to the Converge dashboard to manage projects, review feedback, and generate insights."
+        path="/login"
+        noIndex
+      />
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
