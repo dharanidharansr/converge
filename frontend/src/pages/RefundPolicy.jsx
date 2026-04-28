@@ -22,8 +22,7 @@ const RefundPolicy = () => {
               <h2 className="text-2xl font-semibold mb-4">Overview</h2>
               <p className="text-[#a1a1a1] leading-relaxed">
                 This Cancellation and Refund Policy outlines the terms and
-                conditions for donations made through our "Buy Me a Coffee"
-                feature on Converge.
+                conditions for any purchases or payments made through Converge.
               </p>
             </section>
 
@@ -32,17 +31,16 @@ const RefundPolicy = () => {
                 Nature of Donations
               </h2>
               <p className="text-[#a1a1a1] leading-relaxed">
-                All payments made through the "Buy Me a Coffee" feature are
-                considered voluntary donations to support the development and
-                maintenance of Converge. These are not payments for goods or
-                services.
+                Any payments processed through Converge are considered optional
+                contributions to support the product and are not payments for
+                goods or services unless explicitly stated otherwise.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-semibold mb-4">Refund Policy</h2>
               <p className="text-[#a1a1a1] leading-relaxed mb-4">
-                As donations are voluntary contributions:
+                As contributions are voluntary:
               </p>
               <ul className="list-disc list-inside text-[#a1a1a1] space-y-2 ml-4">
                 <li>
@@ -96,9 +94,9 @@ const RefundPolicy = () => {
             <section>
               <h2 className="text-2xl font-semibold mb-4">Cancellation</h2>
               <p className="text-[#a1a1a1] leading-relaxed">
-                Since donations are one-time contributions, there are no
-                recurring charges to cancel. Each donation is a separate
-                transaction.
+                Since payments are one-time transactions, there are no
+                recurring charges to cancel. Each transaction is handled
+                separately.
               </p>
             </section>
 

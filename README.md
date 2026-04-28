@@ -95,8 +95,6 @@ VITE_GEMINI_API_KEY=your-key-here
 ```
 PORT=8000
 MONGO_URI=mongodb://localhost:27017/converge
-RAZORPAY_KEY_ID=your-razorpay-key-id
-RAZORPAY_KEY_SECRET=your-razorpay-key-secret
 ```
 
 ---
