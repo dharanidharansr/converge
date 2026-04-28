@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "postbuild": "node ./scripts/prerender.cjs",
+    "prerender": "node ./scripts/prerender.cjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -30,7 +32,9 @@
     "eslint": "^9.25.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
+    "express": "^5.2.1",
     "globals": "^16.0.0",
+    "puppeteer": "^24.42.0",
     "vite": "^6.3.5"
   }
 }

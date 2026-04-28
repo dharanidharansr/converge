@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { RiArrowRightLine } from "react-icons/ri";
+import Seo from "../components/Seo";
 
 const steps = [
   {
@@ -64,6 +65,11 @@ export default App;`,
 const Docs = () => {
   return (
     <div className="min-h-screen bg-[#171717] text-[#fafafa]">
+      <Seo
+        title="Converge Docs | React Feedback SDK Setup Guide"
+        description="Learn how to install Converge, configure a project, and embed the feedback SDK in your React app."
+        path="/docs"
+      />
       <div className="max-w-4xl mx-auto py-12 px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

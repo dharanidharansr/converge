@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { FcGoogle } from "react-icons/fc";
+import Seo from "../components/Seo";
 
 const Signup = () => {
   const [email, setEmail] = useState("");
@@ -32,6 +33,12 @@ const Signup = () => {
 
   return (
     <div className="min-h-screen bg-[#171717] text-[#e5e5e5] flex items-center justify-center px-4 py-8">
+      <Seo
+        title="Converge Sign Up"
+        description="Create a Converge account to start collecting product feedback with a lightweight React SDK."
+        path="/signup"
+        noIndex
+      />
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
