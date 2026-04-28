@@ -47,7 +47,7 @@ function App() {
 
 ## Usage
 
-1. Create a project in your [Converge Dashboard](https://converge-dashboard.vercel.app/dashboard)
+1. Create a project in your [Converge Dashboard](https://converge-sdk.vercel.app/dashboard)
 2. Set up your feedback form with custom fields
 3. Copy your project ID and Firebase UID
 4. Add the component to your React app
@@ -95,5 +95,5 @@ For issues and feature requests, please visit our [GitHub repository](https://gi
 
 ## Learn More
 
-For more information on how to use Converge, check out our [documentation](https://converge-dashboard.vercel.app/docs).
+For more information on how to use Converge, check out our [documentation](https://converge-sdk.vercel.app/docs).
 

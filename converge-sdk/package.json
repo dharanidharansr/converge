@@ -47,6 +47,7 @@
   },
   "description": "A beautiful feedback SDK for React applications - Converge",
   "author": "dharanidharansr",
+  "homepage": "https://converge-sdk.vercel.app/",
   "repository": {
     "type": "git",
     "url": "https://github.com/dharanidharansr/converge"

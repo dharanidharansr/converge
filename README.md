@@ -101,7 +101,7 @@ MONGO_URI=mongodb://localhost:27017/converge
 
 ## Dashboard Setup
 
-1. Visit [converge dashboard](https://converge-dashboard.vercel.app/dashboard)
+1. Visit [converge dashboard](https://converge-sdk.vercel.app/dashboard)
 2. Sign in with Google
 3. Create a new project
 4. Configure form fields and theme
@@ -185,7 +185,7 @@ npm publish
 ## Support
 
 * **Issues**: [GitHub Issues](https://github.com/dharanidharansr/converge/issues)
-* **Documentation**: [Converge Docs](https://converge-dashboard.vercel.app/docs)
+* **Documentation**: [Converge Docs](https://converge-sdk.vercel.app/docs)
 
 ---
 
