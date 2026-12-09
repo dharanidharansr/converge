@@ -17,7 +17,17 @@ const App = () => {
   return (
     <BrowserRouter>
       <AuthProvider>
-        <Suspense fallback={<div /> }>
+        <Suspense
+          fallback={
+            <div
+              className="min-h-screen bg-[#171717] flex items-center justify-center"
+              role="status"
+              aria-label="Loading page"
+            >
+              <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-[#f59e0b]" />
+            </div>
+          }
+        >
           <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />

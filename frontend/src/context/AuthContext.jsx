@@ -1,6 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from "react";
 import {
-  getAuth,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   signInWithPopup,
@@ -47,10 +46,21 @@ export const AuthProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    const unsubscribe = auth.onAuthStateChanged(async (firebaseUser) => {
-      try {
-        if (firebaseUser) {
-          // Try to login with backend
+    let isMounted = true;
+    const unsubscribe = auth.onAuthStateChanged((firebaseUser) => {
+      if (!isMounted) {
+        return;
+      }
+
+      setUser(firebaseUser);
+      setLoading(false);
+
+      if (!firebaseUser) {
+        return;
+      }
+
+      const syncUserWithBackend = async () => {
+        try {
           const loginResponse = await fetch(`${API_URL}/api/auth/login`, {
             method: "POST",
             headers: {
@@ -60,27 +70,37 @@ export const AuthProvider = ({ children }) => {
             credentials: "include",
           });
 
+          let backendUser;
           if (loginResponse.ok) {
             const data = await loginResponse.json();
-            setUser({ ...firebaseUser, ...data.user });
+            backendUser = data.user;
           } else if (loginResponse.status === 404) {
-            // User exists in Firebase but not in backend
             const backendResponse = await registerUserWithBackend(firebaseUser);
-            setUser({ ...firebaseUser, ...backendResponse.user });
+            backendUser = backendResponse.user;
+          } else {
+            console.error(
+              "Backend auth sync failed:",
+              loginResponse.status,
+              loginResponse.statusText
+            );
+            return;
           }
-        } else {
-          setUser(null);
+
+          if (isMounted && auth.currentUser?.uid === firebaseUser.uid) {
+            setUser({ ...firebaseUser, ...backendUser });
+          }
+        } catch (error) {
+          console.error("Auth state sync failed:", error);
         }
-      } catch (error) {
-        console.error("Auth state sync failed:", error);
-        // In case of backend errors, still set the Firebase user
-        setUser(firebaseUser);
-      } finally {
-        setLoading(false);
-      }
+      };
+
+      syncUserWithBackend();
     });
 
-    return () => unsubscribe();
+    return () => {
+      isMounted = false;
+      unsubscribe();
+    };
   }, []);
 
   const signup = async (email, password) => {
@@ -170,6 +190,7 @@ export const AuthProvider = ({ children }) => {
 
   const value = {
     user,
+    loading,
     signup,
     login,
     loginWithGoogle,
@@ -178,7 +199,7 @@ export const AuthProvider = ({ children }) => {
 
   return (
     <AuthContext.Provider value={value}>
-      {!loading && children}
+      {children}
     </AuthContext.Provider>
   );
 };
